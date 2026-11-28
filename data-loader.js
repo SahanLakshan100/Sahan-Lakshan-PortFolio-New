@@ -115,7 +115,7 @@ async function loadExperience() {
       <div class="timeline-content">
         ${x.date_range ? `<span class="timeline-date">${x.date_range}${x.location ? ' · ' + x.location : ''}</span>` : ''}
         <h3>${x.role}</h3>
-        <p class="company">${x.company} · Internship</p>
+        <p class="company">${x.company}</p>
         ${(x.bullets || []).length ? `<ul>${x.bullets.map(b => `<li>${b}</li>`).join('')}</ul>` : ''}
         ${(x.stack || []).length ? `<div class="stack">${x.stack.map(s => `<span>${s}</span>`).join('')}</div>` : ''}
       </div>
